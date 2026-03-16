@@ -1,3 +1,5 @@
+🚧 This table is currently a work in progress - status may not yet reflect reality 🚧
+
 # Menu Plugins
 
 | Status                                                       | Plugin               | Origin                                                                     | Edit API                                                 | Framework                                                 | Dialog API                                                         | Comments |
